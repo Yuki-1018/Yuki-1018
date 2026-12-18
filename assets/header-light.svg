@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Yuki — iOS apps, emulation, Japanese localization">
+  <defs>
+    <linearGradient id="mikan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdba74"/>
+      <stop offset="0.55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#d8dee4"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="360" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="#f6f8fa"/>
+    <rect x="760" y="0" width="440" height="360" fill="url(#dots)"/>
+    <circle cx="1120" cy="-40" r="220" fill="#f97316" opacity="0.10"/>
+    <rect x="72" y="76" width="56" height="6" rx="3" fill="#f97316"/>
+    <text x="70" y="178" font-family="-apple-system, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="88" font-weight="700" letter-spacing="-2" fill="#1f2328">Yuki<tspan dx="22" font-size="42" font-weight="600" letter-spacing="2" fill="#59636e">ゆうき</tspan></text>
+    <text x="74" y="234" font-family="-apple-system, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-size="30" fill="#59636e">iOS apps · Emulation · Japanese localization</text>
+    <text x="74" y="292" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="22" fill="#818c98">yuki1018.com&#160;&#160;·&#160;&#160;Japan</text>
+    <g>
+      <rect x="878" y="72" width="216" height="216" rx="50" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+      <rect x="894" y="88" width="184" height="184" rx="40" fill="none" stroke="#d0d7de" stroke-width="1" opacity="0.6"/>
+      <path d="M986 128 q4 -18 16 -26" fill="none" stroke="#16a34a" stroke-width="6" stroke-linecap="round"/>
+      <ellipse cx="1024" cy="104" rx="30" ry="13" transform="rotate(-28 1024 104)" fill="#22c55e"/>
+      <circle cx="986" cy="196" r="60" fill="url(#mikan)"/>
+      <ellipse cx="962" cy="172" rx="20" ry="12" transform="rotate(-32 962 172)" fill="#ffffff" opacity="0.35"/>
+      <circle cx="986" cy="140" r="5" fill="#c2410c"/>
+    </g>
+    <circle cx="850" cy="92" r="4" fill="#f97316"/>
+    <circle cx="1132" cy="300" r="4" fill="#818c98"/>
+    <path d="M838 282 h16 M846 274 v16" stroke="#818c98" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="24" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+</svg>
